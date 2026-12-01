@@ -1,7 +1,7 @@
 // ====== WAJIB DIISI SEBELUM RUN ======
 
 /// URL hasil deployment Vercel (HTTPS), diakhiri "/api" TANPA garis miring di belakang.
-const String baseUrl = 'https://dailynote-api.vercel.app/api';
+const String baseUrl = 'https://tamodul10707012400005.vercel.app/api';
 
 /// Data halaman Profil
 const String profilNama = 'Nama Lengkap Kamu';
